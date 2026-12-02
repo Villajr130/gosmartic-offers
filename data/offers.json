@@ -3,31 +3,31 @@
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/71I5wT8ZNqL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:05:00.975Z"
+    "last_checked_at": "2026-12-02T02:16:20.815Z"
   },
   "2": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/61LNOAooJHL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:05:05.444Z"
+    "last_checked_at": "2026-12-02T02:16:27.634Z"
   },
   "3": {
     "is_on_sale": true,
     "discount_percentage": 8,
     "image_url": "https://m.media-amazon.com/images/I/617b0iQyo9L._AC_SX342_SY445_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:05:13.410Z"
+    "last_checked_at": "2026-12-02T02:16:35.944Z"
   },
   "4": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/61X5FknDWuL._AC_SX342_SY445_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:05:16.284Z"
+    "last_checked_at": "2026-12-02T02:16:43.649Z"
   },
   "5": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/61j5RD1d9KL._AC_SX342_SY445_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:05:20.010Z"
+    "last_checked_at": "2026-12-02T02:16:49.347Z"
   },
   "6": {
     "is_on_sale": false,
@@ -44,200 +44,200 @@
   "9": {
     "is_on_sale": false,
     "discount_percentage": 0,
-    "image_url": "https://m.media-amazon.com/images/I/61u8NBHd9FL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:05:28.359Z"
+    "image_url": "https://m.media-amazon.com/images/I/71-cxa6JifL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "last_checked_at": "2026-12-02T02:16:55.820Z"
   },
   "11": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/516cLeBeX3L._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:05:32.713Z"
+    "last_checked_at": "2026-12-02T02:16:59.308Z"
   },
   "12": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/71polnCq65L._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:05:36.689Z"
+    "last_checked_at": "2026-12-02T02:17:03.774Z"
   },
   "13": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/81LwDsO0MTL._AC_SX300_SY300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:05:39.762Z"
+    "last_checked_at": "2026-12-02T02:17:09.814Z"
   },
   "14": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/81HrdSPgjIL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:05:42.882Z"
+    "last_checked_at": "2026-12-02T02:17:16.901Z"
   },
   "16": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/81cGsD4vQCL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:05:55.658Z"
+    "last_checked_at": "2026-12-02T02:17:29.677Z"
   },
   "17": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/81xHfm1Xu1L._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:05:59.068Z"
+    "last_checked_at": "2026-12-02T02:17:33.381Z"
   },
   "18": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/71rlu0fZ6TL._AC_SX300_SY300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:06:02.736Z"
+    "last_checked_at": "2026-12-02T02:17:42.276Z"
   },
   "20": {
-    "is_on_sale": true,
-    "discount_percentage": 11,
+    "is_on_sale": false,
+    "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/71lsXIgJXcL._AC_SX300_SY300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:06:05.917Z"
+    "last_checked_at": "2026-12-02T02:17:48.771Z"
   },
   "21": {
-    "is_on_sale": true,
-    "discount_percentage": 10,
+    "is_on_sale": false,
+    "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/71Nv1YhnAFL._AC_SX342_SY445_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:06:11.760Z"
+    "last_checked_at": "2026-12-02T02:17:56.166Z"
   },
   "22": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/61kvh6gi+hL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:06:16.307Z"
+    "last_checked_at": "2026-12-02T02:18:10.708Z"
   },
   "23": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/71B1MUY+CJL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:06:19.761Z"
+    "last_checked_at": "2026-12-02T02:18:22.727Z"
   },
   "24": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/71e5pPKFohL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:06:23.710Z"
+    "last_checked_at": "2026-12-02T02:18:26.018Z"
   },
   "25": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/61hny35fAgL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:06:26.938Z"
+    "last_checked_at": "2026-12-02T02:18:33.948Z"
   },
   "26": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/51pi7WZUHLL._AC_SX300_SY300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:06:31.264Z"
+    "last_checked_at": "2026-12-02T02:18:43.592Z"
   },
   "29": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/71GaGnpTsRL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:06:35.114Z"
+    "last_checked_at": "2026-12-02T02:18:53.593Z"
   },
   "30": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/719jiwiE6SL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:06:38.914Z"
+    "last_checked_at": "2026-12-02T02:19:03.636Z"
   },
   "31": {
     "is_on_sale": true,
     "discount_percentage": 24,
     "image_url": "https://m.media-amazon.com/images/I/61VHVpa4wvL._AC_SX342_SY445_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:06:44.111Z"
+    "last_checked_at": "2026-12-02T02:19:29.056Z"
   },
   "32": {
     "is_on_sale": true,
-    "discount_percentage": 27,
+    "discount_percentage": 28,
     "image_url": "https://m.media-amazon.com/images/I/618GW-ehp+L._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:06:47.943Z"
+    "last_checked_at": "2026-12-02T02:19:37.074Z"
   },
   "33": {
-    "is_on_sale": false,
-    "discount_percentage": 0,
+    "is_on_sale": true,
+    "discount_percentage": 10,
     "image_url": "https://m.media-amazon.com/images/I/7145wS7q7hL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:06:51.347Z"
+    "last_checked_at": "2026-12-02T02:19:50.819Z"
   },
   "34": {
-    "is_on_sale": true,
-    "discount_percentage": 16,
+    "is_on_sale": false,
+    "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/619U0gfndwL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:06:54.821Z"
+    "last_checked_at": "2026-12-02T02:20:00.049Z"
   },
   "35": {
     "is_on_sale": true,
-    "discount_percentage": 35,
+    "discount_percentage": 25,
     "image_url": "https://m.media-amazon.com/images/I/711fvkuXFwL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:06:58.725Z"
+    "last_checked_at": "2026-12-02T02:20:05.561Z"
   },
   "36": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/61HGj2xo6CL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:07:01.850Z"
+    "last_checked_at": "2026-12-02T02:20:12.603Z"
   },
   "37": {
     "is_on_sale": true,
-    "discount_percentage": 12,
+    "discount_percentage": 6,
     "image_url": "https://m.media-amazon.com/images/I/61+2Wr079NL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:07:05.537Z"
+    "last_checked_at": "2026-12-02T02:20:24.139Z"
   },
   "38": {
-    "is_on_sale": true,
-    "discount_percentage": 33,
+    "is_on_sale": false,
+    "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/61ElWawpsLL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:07:12.601Z"
+    "last_checked_at": "2026-12-02T02:20:27.770Z"
   },
   "39": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/51ZNOBaCNwS._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:07:16.138Z"
+    "last_checked_at": "2026-12-02T02:20:31.272Z"
   },
   "40": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/51ZwCSY1lhL._AC_SX300_SY300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:07:20.332Z"
+    "last_checked_at": "2026-12-02T02:20:40.908Z"
   },
   "41": {
     "is_on_sale": true,
     "discount_percentage": 10,
     "image_url": "https://m.media-amazon.com/images/I/41sH5nGw3SL._SY445_SX342_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:07:24.470Z"
+    "last_checked_at": "2026-12-02T02:20:44.813Z"
   },
   "42": {
-    "is_on_sale": true,
-    "discount_percentage": 7,
+    "is_on_sale": false,
+    "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/61ClqppBT8L._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:07:27.596Z"
+    "last_checked_at": "2026-12-02T02:20:54.331Z"
   },
   "43": {
     "is_on_sale": true,
     "discount_percentage": 41,
     "image_url": "https://m.media-amazon.com/images/I/61T85CGI4ZL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:07:31.393Z"
+    "last_checked_at": "2026-12-02T02:21:01.032Z"
   },
   "44": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/611xXRaWhPL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:07:35.293Z"
+    "last_checked_at": "2026-12-02T02:21:04.615Z"
   },
   "45": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/61aknatMqRL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:07:47.368Z"
+    "last_checked_at": "2026-12-02T02:21:08.862Z"
   },
   "46": {
     "is_on_sale": false,
     "discount_percentage": 0,
     "image_url": "https://m.media-amazon.com/images/I/51sO7lYtkHL._AC_SY300_SX300_QL70_ML2_.jpg",
-    "last_checked_at": "2026-11-30T19:07:54.524Z"
+    "last_checked_at": "2026-12-02T02:21:12.445Z"
   },
-  "_last_updated": "2026-11-30T19:07:55.324Z"
+  "_last_updated": "2026-12-02T02:21:13.246Z"
 }
